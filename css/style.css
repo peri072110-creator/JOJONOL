@@ -106,6 +106,11 @@ body {
       line-height: 22px;
       letter-spacing: 0.5px;
     }
+    .ro{
+      height: 300px;
+      width: 1px;
+      background: white;
+    }
   }
 }
 

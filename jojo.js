@@ -855,26 +855,131 @@
 
 // Введи строку. Если в верхнем регистре — “UPPER”.
 
+// let koko = prompt("Введи строку.");
+
+// if (koko == koko.toUpperCase()) {
+//   console.log("UPPER");
+// } else {
+//   console.log("lu");
+// }
+
 // Введи строку. Если в нижнем  регистре — “lower”.
+
+// let koko = prompt("Введи строку.");
+
+// if (koko == koko.toLowerCase()) {
+//   console.log("lower");
+// } else {
+//   console.log("lu");
+// }
 
 // Введи строку. Если есть ( — “Скобка”.
 
+// let koko = prompt("Введи строку.");
+
+// if (koko.includes('')) {
+//   console.log("Скобка");
+// } else {
+//   console.log("lu");
+// }
+
 // Введи строку. Если есть ) — “Скобка”.
+
+// let koko = prompt("Введи строку.");
+
+// if (koko.includes('))) {
+//   console.log("Скобка");
+// } else {
+//   console.log("lu");
+// }
 
 // Введи число. Если делится на 9 — “9”.
 
+// let koko = +prompt("Введи число.");
+// if (koko  % 9) {
+//   console.log("9");
+// } 
+// else {
+//   console.log("lu");
+// }
+
 // Введи строку. Если есть & — “Амперсанд”.
+
+// let koko = prompt("Введи строку.");
+
+// if (koko.includes('&')) {
+//   console.log("Амперсанд");
+// } else {
+//   console.log("lu");
+// }
 
 // Введи строку. Если есть * — “Звезда”.
 
+// let koko = prompt("Введи строку.");
+
+// if (koko.includes('*')) {
+//   console.log("Звезда");
+// } else {
+//   console.log("lu");
+// }
+
 // Введи строку. Если длина от 5 до 10 — “Средняя”.
+
+// let koko = prompt("Введи строку.");
+
+// if (koko.length >= 5 && koko.length >= 10) {
+//   console.log("Звезда");
+// } else {
+//   console.log("lu");
+// }
 
 // Введи число. Если равно 111 — “Три единицы”.
 
+// let koko = +prompt("Введи число.");
+// if (koko == 111) {
+//   console.log("Три единицы");
+// } 
+// else {
+//   console.log("lu");
+// }
+
 // Введи строку. Если начинается с http — “Ссылка”.
+
+// let koko = prompt("Введи строку.");
+
+// if (koko.includes('http')) {
+//   console.log("Ссылка");
+// } else {
+//   console.log("lu");
+// }
 
 // Введи строку. Если есть www — “WWW”.
 
+// let koko = prompt("Введи строку.");
+
+// if (koko.includes('www')) {
+//   console.log("WWW");
+// } else {
+//   console.log("lu");
+// }
+
 // Введи число. Если больше 0 и меньше 1 — “Дробное”.
 
+// let koko = +prompt("Введи число.");
+
+//  if (koko > 0 && koko < 1){
+//   console.log("Дробное");
+// } 
+// else {
+//   console.log("lu");
+// }
+
 // Введи строку. Если содержит и цифры и буквы — “Смешанная”.
+
+// let koko = prompt("Введи строку.");
+
+// if (koko.includes('q') || koko.includes('4')) {
+//   console.log("Смешанная");
+// } else {
+//   console.log("lu");
+// }
